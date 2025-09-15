@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/HP/Documents/Master/Data_Science/online_shoppers_intention/mlruns/0/models/m-766798020ede47d499f322e563536f9a/artifacts
+creation_timestamp: 1757786225804
+experiment_id: '0'
+last_updated_timestamp: 1757786230845
+model_id: m-766798020ede47d499f322e563536f9a
+model_type: null
+name: fraud_model
+source_run_id: 769533166a094124929719de9006e82f
+status: 2
+status_message: null

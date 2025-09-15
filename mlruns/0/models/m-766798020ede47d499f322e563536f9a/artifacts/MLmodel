@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/HP/Documents/Master/Data_Science/online_shoppers_intention/mlruns/0/models/m-766798020ede47d499f322e563536f9a/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.3.2
+model_id: m-766798020ede47d499f322e563536f9a
+model_size_bytes: 15464302
+model_uuid: m-766798020ede47d499f322e563536f9a
+prompts: null
+run_id: 769533166a094124929719de9006e82f
+utc_time_created: '2025-09-13 17:57:05.851484'
